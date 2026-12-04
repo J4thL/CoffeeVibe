@@ -32,3 +32,7 @@ Change these values if your local MySQL setup uses different credentials.
 ## Object-Oriented Programming
 - `Database` class: creates the PDO database connection.
 - `Auth` class: encapsulates registration, login, session checks, and logout.
+
+## Demo
+- https://drive.google.com/file/d/1D9GBPJLVL7Hupoj1nB_ToLIMC_g3oiIJ/view?usp=drive_link
+
