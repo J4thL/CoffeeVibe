@@ -1,3 +1,6 @@
+##info
+- Solteo_Jodel_LabExam2
+  
 ## Requirements
 - XAMPP (Apache and MySQL)
 - PHP 8.0+ recommended
